@@ -4,188 +4,57 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>hello world</title>
+    <link rel="stylesheet" href="style/header.css">
+    <link rel="stylesheet" href="style/acceuil.css">
+    <script src="script/back.js" defer></script>
+    <script src="script/script.js"defer></script>
+
 </head>
 <body>
+<!-- header -->
     <header>
-        <img src="assets/logo.png" alt="logo">
+        <img id = logo src="assets/logo.png" alt="logo">
         <a href="http://">Les formations</a>
         <div class = "recherche" alt = "barre de recherche">
             <input type="text" placeholder="Rechercher...">
             <button>🔍</button>
         </div>
-        <div class button-compte>
+        <div class ="button-compte">
             <button id="connexion">connexion</button>
             <button id="inscription">inscription</button>
         </div>
+        <button class="burger" id="burger">☰</button>
+
+
     </header>
+<!-- hero -->
     <section class="hero">
         <div class = "contenu-hero">
-            <h1>Klivio, l’allié de votre progression</h1>
-            <p>Les meilleures formations sur le développement personnel</p>
+            <h1>KLIVIO, L'ALIÉ DE VOTRE PROGRESSION</h1>
+            <p>LES MEILLEURES FORMATIONS SUR LE DÉVELOPPEMENT PERSONEL</p>
+            <button class = savoir-plus>En savoir plus</button>
         </div>
     </section>
-    <section class="formations">
-        <h2>Les formations populaires</h2>
-        
-        <div class="formation1">
-            <img src="assets/img-course.png" alt="formation 1">
-            <p id="prix">15,99<del>€60 €</del></p>
-            <h3>Parler en public</h3>
-            <p>Sonia Lefèvre | Coach prise de parole</p>
-            <div class="stars">
-                <span data-value="1">★</span>
-                <span data-value="2">★</span>
-                <span data-value="3">★</span>
-                <span data-value="4">★</span>
-                <span data-value="5">★</span>
-            </div>
-            <p>Gagnez en aisance et captez votre auditoire</p>
-        </div>
-        
-        <div class="formation2">
-            <img src="assets/img-course.png" alt="formation 1">
-            <p id="prix">15,99<del>€60 €</del></p>
-            <h3>Gérer le stress</h3>
-            <p>Lucie Garnier | Formatrice</p>
-            <div class="stars">
-                <span data-value="1">★</span>
-                <span data-value="2">★</span>
-                <span data-value="3">★</span>
-                <span data-value="4">★</span>
-                <span data-value="5">★</span>
-            </div>
-            <p>Apprenez à rester serein face aux défis</p>
-        </div>
 
-        <div class="formation3">
-            <img src="assets/img-course.png" alt="formation 1">
-            <p id="prix">15,99<del>€60 €</del></p>
-            <h3>Travailler en équipe</h3>
-            <p>David Moreau | Expert</p>
-            <div class="stars">
-                <span data-value="1">★</span>
-                <span data-value="2">★</span>
-                <span data-value="3">★</span>
-                <span data-value="4">★</span>
-                <span data-value="5">★</span>
-            </div>
-            <p>Collaborez efficacement, même à distance</p>
-        </div>
+<!-- Section 1 -->
+        <section class="container">
+            <h2>Nos formations populaires</h2>
+            <div id="formations-populaires" class="formations"></div>
+            <button id="infos">Voir plus de formations</button>
+        </section>
 
-        <div class="formation4">
-            <img src="assets/img-course.png" alt="formation 1">
-            <p id="prix">15,99<del>€60 €</del></p>
-            <h3>Gérer son temps</h3>
-            <p>Claire Dumas | Coach organisation</p>
-            <div class="stars">
-                <span data-value="1">★</span>
-                <span data-value="2">★</span>
-                <span data-value="3">★</span>
-                <span data-value="4">★</span>
-                <span data-value="5">★</span>
-            </div>
-            <p>Optimisez vos journées et gagnez en efficacité</p>
-        </div>
-        <btn id="infos">Voir plus de formations</btn>
-    </section>
-<!-- secrtion 2 -->
-    <section class="container-1">
-        <h2>Les formations récentes</h2>
-        
-        <div class="formation1">
-            <img src="assets/img-course.png" alt="formation 1">
-            <p id="prix">15,99<del>€60 €</del></p>
-            <h3>Mieux communiquer</h3>
-            <p>Julien Martel | Coach en comm.</p>
-            <div class="stars">
-                <span data-value="1">★</span>
-                <span data-value="2">★</span>
-                <span data-value="3">★</span>
-                <span data-value="4">★</span>
-                <span data-value="5">★</span>
-            </div>
-            <p>Améliorez vos échanges et votre impact relationnel</p>
-        </div>
-        
-                <div class="formation2">
-            <img src="assets/img-course.png" alt="formation 1">
-            <p id="prix">15,99<del>€60 €</del></p>
-            <h3>Maîtriser ses émotions</h3>
-            <p>Amel Benali | Psy. du travail</p>
-            <div class="stars">
-                <span data-value="1">★</span>
-                <span data-value="2">★</span>
-                <span data-value="3">★</span>
-                <span data-value="4">★</span>
-                <span data-value="5">★</span>
-            </div>
-            <p>Développez calme et intelligence émotionnelle</p>
-        </div>
+<!-- Section 2 -->
+        <section class="container-1">
+            <h2>Les formations récentes</h2>
+            <div id="formations-recentes" class="formations"></div>
+            <button id="infos-recentes">Voir plus de formations</button>
+        </section>
 
-                <div class="formation3">
-            <img src="assets/img-course.png" alt="formation 1">
-            <p id="prix">15,99<del>€60 €</del></p>
-            <h3>Résoudre les problèmes</h3>
-            <p>Thomas Rivière | Expert</p>
-            <div class="stars">
-                <span data-value="1">★</span>
-                <span data-value="2">★</span>
-                <span data-value="3">★</span>
-                <span data-value="4">★</span>
-                <span data-value="5">★</span>
-            </div>
-            <p>Analysez, décidez et trouvez des solutions durables</p>
-        </div>
-
-                <div class="formation4">
-            <img src="assets/img-course.png" alt="formation 1">
-            <p id="prix">15,99<del>€60 €</del></p>
-            <h3>Leadership positif</h3>
-            <p>Marc Nguyen | Consultant</p>
-            <div class="stars">
-                <span data-value="1">★</span>
-                <span data-value="2">★</span>
-                <span data-value="3">★</span>
-                <span data-value="4">★</span>
-                <span data-value="5">★</span>
-            </div>
-            <p>Inspirez, motivez et fédérez votre équipe</p>
-        </div>
-        <btn id="infos">Voir plus de formations</btn>
-    </section>
-    <!-- avis client -->
-    <section class="avis">
-        <h2>Avis clients</h2>
-        <div class = "avis1">
-            <img src="assets/juliette.png" alt="Photo de profil">
-            <h3>Juliette</h3>
-                <div class="stars">
-                    <span data-value="1">★</span>
-                    <span data-value="2">★</span>
-                    <span data-value="3">★</span>
-                    <span data-value="4">★</span>
-                    <span data-value="5">★</span>
-                </div>
-            <p>J’ai trouvé le parcours très bien structuré : vidéos courtes, quizzes pertinents et projets 
-                pratiques qui m’ont permis d’appliquer immédiatement les notions. L’interface est claire 
-                et la progression est motivante — parfait pour se former en autonomie.</p>
-        </div>
-
-        <div class = "avis2">
-            <img src="assets/camille.png" alt="Photo de profil">
-            <h3>camille</h3>
-                <div class="stars">
-                    <span data-value="1">★</span>
-                    <span data-value="2">★</span>
-                    <span data-value="3">★</span>
-                    <span data-value="4">★</span>
-                    <span data-value="5">★</span>
-                </div>
-            <p>Bon équilibre entre théorie et pratique. Les chapitres sont détaillés, et le support et 
-            les corrections automatiques ont vraiment aidé. Idéal pour démarrer et progresser 
-            rapidement.</p>
-        </div>       
-    </section>
+<!-- avis client -->
+        <section class="avis">
+            <h2>Avis clients</h2>
+            <div id="liste-avis"></div>
+        </section>
 <!-- description -->
         <section class="description">
             <div class = description1>
@@ -234,7 +103,7 @@
                 <img src="assets/logo.png" alt="logo">
             </div>    
         </section>
-
+<!-- formulaire de contact -->
         <section class="contact">
             <H2>Nous contacter</H2>
 
@@ -245,27 +114,49 @@
                 <button type="submit">Envoyer</button>
             </form>
         </section>
+<!-- footer -->
+        
+<footer class="footer">
 
-        <footer>
-            <img src="assets/logo.png" alt="logo">
-            <h4>Mentions légales</h4>
-            <a href="http://">CGU</a>
-            <a href="http://">CGV</a>
-            <a href="http://">FAQ</a>
-            <a href="http://">Contact</a>
+    <div class="footer-logo">
+        <img src="assets/logo.png" alt="Logo Klivio">
+    </div>
 
-            <h4>Coordonnées</h4>
-            <a href="http://">1 place république, 75003 Paris</a>
-            <a href="http://">01.02.03.04.05</a>
-            <a href="http://">contact@klivio.fr</a>
+    <div class="footer-legal">
+        <h4>Mentions légales</h4>
+        <nav>
+            <a href="#">CGU</a>
+            <a href="#">CGV</a>
+            <a href="#">FAQ</a>
+            <a href="#">Contact</a>
+        </nav>
+    </div>
 
-            <div class button-compte>
-                <button id="connexion">connexion</button>
-                <button id="inscription">inscription</button>
-            </div>
+    <div class="footer-coordonnees">
+        <h4>Coordonnées</h4>
+        <a href="#">♧ 1 place république,<br>75003 Paris</a>
+        <a href="#">☎ 01.02.03.04.05</a>
+        <a href="#">✉ contact@klivio.fr</a>
+    </div>
 
-            <p>© Klivio -  2025</p>
-            <p>Suivez - nous</p>
-        </footer>
+    <div class="button-compte">
+        <button id="connexion">Connexion</button>
+        <button id="inscription">Inscription</button>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© Klivio - 2025</p>
+
+        <div class="footer-social">
+            <span>Suivez-nous</span>
+            <a href="#">f</a>
+            <a href="#">𝕏</a>
+            <a href="#">◎</a>
+            <a href="#">in</a>
+        </div>
+    </div>
+
+</footer>
+
 </body>
 </html>
