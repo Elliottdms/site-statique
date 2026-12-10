@@ -215,6 +215,27 @@ h2 {
     color: #152238;
 }
 
+.description1 li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding-left: 0;
+}
+
+.description1 li i {
+    flex-shrink: 0;
+}
+
+.description2 li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding-left: 0;
+}
+
+.description2 li i {
+    flex-shrink: 0;
+}
 /* bloc1 */
 
 .description {
@@ -270,29 +291,6 @@ h2 {
     font-weight: bold;
 }
 
-.description1 li:nth-child(1)::before {
-    content: "↗";
-}
-
-.description1 li:nth-child(2)::before {
-    content: "✎";
-}
-
-.description1 li:nth-child(3)::before {
-    content: "↓";
-}
-
-.description1 li:nth-child(4)::before {
-    content: "☆";
-}
-
-.description1 li:nth-child(5)::before {
-    content: "◷";
-}
-
-.description1 li:nth-child(6)::before {
-    content: "☏";
-}
 
 .description1 img {
     grid-column: 2;
@@ -351,25 +349,6 @@ h2 {
     font-weight: bold;
 }
 
-.description2 li:nth-child(1)::before {
-    content: "♙";
-}
-
-.description2 li:nth-child(2)::before {
-    content: "♡";
-}
-
-.description2 li:nth-child(3)::before {
-    content: "✎";
-}
-
-.description2 li:nth-child(4)::before {
-    content: "⚙";
-}
-
-.description2 li:nth-child(5)::before {
-    content: "♧";
-}
 
 .description2 img {
     grid-column: 1;

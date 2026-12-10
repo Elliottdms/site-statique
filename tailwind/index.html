@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hello world</title>
+    <link rel="stylesheet" href="style/header.css">
+    <link rel="stylesheet" href="style/acceuil.css">
+    <script src="https://kit.fontawesome.com/6f33149dd0.js" crossorigin="anonymous"></script>
+    <script src="script/back.js" defer></script>
+    <script src="script/script.js"defer></script>
+
+</head>
+<body>
+<!-- header -->
+    <header>
+        <img id = logo src="assets/logo.png" alt="logo">
+        <a href="http://">Les formations</a>
+        <div class = "recherche" alt = "barre de recherche">
+            <input type="text" placeholder="Rechercher...">
+            <button id="loupe"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+        <div class ="button-compte">
+            <button id="connexion">connexion</button>
+            <button id="inscription">inscription</button>
+        </div>
+        <button class="burger" id="burger">☰</button>
+
+
+    </header>
+<!-- hero -->
+    <section class="hero">
+        <div class = "contenu-hero">
+            <h1>KLIVIO, L'ALIÉ DE VOTRE PROGRESSION</h1>
+            <p>LES MEILLEURES FORMATIONS SUR LE DÉVELOPPEMENT PERSONEL</p>
+            <button class = savoir-plus>En savoir plus</button>
+        </div>
+    </section>
+
+<!-- Section 1 -->
+        <section class="container">
+            <h2>Nos formations populaires</h2>
+            <div id="formations-populaires" class="formations"></div>
+            <button id="infos">Voir plus de formations</button>
+        </section>
+
+<!-- Section 2 -->
+        <section class="container-1">
+            <h2>Les formations récentes</h2>
+            <div id="formations-recentes" class="formations"></div>
+            <button id="infos-recentes">Voir plus de formations</button>
+        </section>
+
+<!-- avis client -->
+        <section class="avis">
+            <h2>Avis clients</h2>
+            <div id="liste-avis"></div>
+        </section>
+<!-- description -->
+        <section class="description">
+            <div class = description1>
+                <h2>Les avantages Klivio</h2>
+                <ul>
+                    <li>Suivi de sa progression </li>
+                    <li><i id="icone-1" class="fa-solid fa-pen"></i><span>Exercices et QCM pour la mise en pratique </span> </li>
+                    <li><i id="icone-1" class="fa-solid fa-download"></i><span>Possibilité de télécharger/imprimer les formations </span> </li>
+                    <li><i id="icone-1" class="fa-regular fa-star"></i><span>Contenu qualitatif et vérifié </span> </li>
+                    <li><i id="icone-1" class="fa-solid fa-clock-rotate-left"></i><span>Suivi en autonomie, 24h/24, 7j/7 </span></li>
+                    <li><i id="icone-1" class="fa-regular fa-message"></i><span>Espaces d’échanges dédiés pour poser ses questions sur les formations </span></li>
+                </ul>
+                <img src="assets/avantages.png" alt="image de présentation">
+            </div>
+            
+
+            <div class = description2>
+                <h2>Créez vos formations avec Klivio</h2>
+                <ul>
+                    <li><i id="icone-2" class="fa-solid fa-hand-holding-heart"></i><span>Commission unique, au pourcentage sur les ventes </span></li>
+                    <li><i id="icone-2" class="fa-solid fa-thumbs-up"></i><span>Mise en avant sur la plateforme</span> </li>
+                    <li><i id="icone-2" class="fa-solid fa-pen"></i><span>Contrôle total sur le cours : contenu, prix </span></li>
+                    <li><i id="icone-2" class="fa-solid fa-gear"></i><span>Fonctionnalités avancées : espace commentaires, 
+                        possibilité de créer des QCM, exercices, vidéos, 
+                        téléchargement en PDF, suivi des statistiques des 
+                        ventes, gestion de codes promos, gestion de la 
+                        facturation, etc </span> </li>
+                    <li> <i id="icone"class="fa-solid fa-circle-user"></i><span>Le professeur reste 100% propriétaire de sa formation et conserve tous ses droits d’auteur</span></li>
+                </ul>
+                <img src="assets/become-author.png" alt="image de présentation">
+            </div>
+            
+
+            <div class = "a props">
+                <h2>À propos de Klivio</h2>
+                <p>Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre 
+                    approche éducative. Nous nous engageons à assurer une rémunération 
+                    équitable pour les créateurs de contenu, reconnaissant la qualité de leur 
+                    travail. 
+                    Favorisant l'autonomie d'apprentissage, notre plateforme offre la flexibilité  
+                    écessaire pour explorer divers sujets. La transparence est au cœur de notre 
+                    démarche, garantissant une clarté totale sur les formations que les 
+                    instructeurs proposent. Ensemble, ces valeurs forment le socle d'une  
+                    ducation enrichissante et équitable, guidant notre mission d'offrir des 
+                    pportunités d'apprentissage de qualité</p>
+                <img src="assets/logo.png" alt="logo">
+            </div>    
+        </section>
+<!-- formulaire de contact -->
+        <section class="contact">
+            <H2>Nous contacter</H2>
+
+            <form id="contact">
+                <input type="text" placeholder="Votre nom">
+                <input type="email" placeholder="Votre email">
+                <textarea placeholder="Votre message..." rows="5"></textarea>
+                <button type="submit">Envoyer</button>
+            </form>
+        </section>
+<!-- footer -->
+        
+<footer class="footer">
+
+    <div class="footer-logo">
+        <img src="assets/logo.png" alt="Logo Klivio">
+    </div>
+
+    <div class="footer-legal">
+        <h4>Mentions légales</h4>
+        <nav>
+            <a href="#">CGU</a>
+            <a href="#">CGV</a>
+            <a href="#">FAQ</a>
+            <a href="#">Contact</a>
+        </nav>
+    </div>
+
+    <div class="footer-coordonnees">
+        <h4>Coordonnées</h4>
+        <a href="#"><i class="fa-sharp fa-regular fa-location-dot"></i> 1 place république,<br>75003 Paris</a>
+        <a href="#"><i class="fa-solid fa-phone"></i> 01.02.03.04.05</a>
+        <a href="#"><i class="fa-regular fa-envelope"></i> contact@klivio.fr</a>
+    </div>
+
+    <div class="button-compte">
+        <button id="connexion">Connexion</button>
+        <button id="inscription">Inscription</button>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© Klivio - 2025</p>
+
+        <div class="footer-social">
+            <span>Suivez-nous</span>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-square-linkedin"></i></a>
+        </div>
+    </div>
+
+</footer>
+
+</body>
+</html>

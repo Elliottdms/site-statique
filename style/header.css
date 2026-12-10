@@ -47,6 +47,10 @@ header a {
     color: white;
 }
 
+#loupe{
+    color: white;
+}
+
 .recherche button {
     background: transparent;
     border: none;
@@ -75,18 +79,11 @@ header a {
     background: linear-gradient(90deg, #39d98a, #16b8d0);
     color: #152238;
 }
-.burger {
-    display: none;
-}
-
-
-/* header responcive*/
-
 
 #burger {
     display: none;
 }
-
+/* header responcive */
 @media screen and (max-width: 768px) {
 
     header {
@@ -253,7 +250,7 @@ header a {
 }
 
 
-/* FOOTER RESPONSIVE */
+/* footer responcive */
 
 @media screen and (max-width: 768px) {
 
