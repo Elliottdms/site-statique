@@ -62,8 +62,7 @@ header a {
     gap: 20px;
 }
 
-#connexion,
-#inscription {
+#connexion, #inscription {
     padding: 14px 25px;
     border: none;
     border-radius: 8px;
@@ -102,8 +101,7 @@ header a {
         width: 100px;
     }
 
-    .recherche,
-    header a {
+    .recherche, header a {
         display: none;
     }
 

@@ -39,8 +39,7 @@
 }
 
 /* contenues */
-.container,
-.container-1 {
+.container, .container-1 {
     width: 100%;
     padding: 50px 6%;
     font-family: 'Poppins', sans-serif;
@@ -131,8 +130,7 @@ h2 {
 }
 
 /* boutons des formations */
-#infos,
-#infos-recentes {
+#infos, #infos-recentes {
     display: block;
     margin: 45px auto 0;
     padding: 13px 30px;
@@ -438,8 +436,7 @@ h2 {
     width: 100%;
 }
 
-#contact input,
-#contact textarea {
+#contact input, #contact textarea {
     width: 100%;
     background-color: #152238;
     color: white;
@@ -454,8 +451,7 @@ h2 {
     padding: 15px 20px;
 }
 
-#contact input::placeholder,
-#contact textarea::placeholder {
+#contact input::placeholder, #contact textarea::placeholder {
     color: white;
     opacity: 1;
 }
@@ -514,8 +510,7 @@ h2 {
     }
 
     /* contenue formation*/
-    .container,
-    .container-1 {
+    .container, .container-1 {
         width: 100%;
         padding: 35px 5%;
     }
@@ -785,12 +780,7 @@ h2 {
         font-size: 23px;
     }
 
-    h2,
-    .avis h2,
-    .contact h2,
-    .description1 h2,
-    .description2 h2,
-    .description .a.props h2 {
+    h2.avis h2, .contact h2, .description1 h2, .description2 h2, .description .a.props h2 {
         font-size: 23px;
     }
 
@@ -806,8 +796,7 @@ h2 {
         font-size: 19px;
     }
 
-    .description1 li,
-    .description2 li {
+    .description1 li, .description2 li {
         font-size: 14px;
     }
 
