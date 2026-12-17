@@ -19,15 +19,15 @@ function afficherFormations(formations, conteneur) {
         conteneur.innerHTML += `
             <div class="formation">
                 <img src="assets/img-course.png" alt="Formation ${f[0]}">
-                <p class="prix">15,99 <del>60 €</del></p>
+                <p class="prix">15,99 €<del>60 €</del></p>
                 <h3>${f[0]}</h3>
                 <p>${f[1]}</p>
                 <div class="stars">
-                    <span data-value="1">★</span>
-                    <span data-value="2">★</span>
-                    <span data-value="3">★</span>
-                    <span data-value="4">★</span>
-                    <span data-value="5">★</span>
+                    <span data-value="1"><i class="fa-solid fa-star"></i></span>
+                    <span data-value="2"><i class="fa-solid fa-star"></i></span>
+                    <span data-value="3"><i class="fa-solid fa-star"></i></span>
+                    <span data-value="4"><i class="fa-solid fa-star"></i></span>
+                    <span data-value="5"><i class="fa-solid fa-star"></i></span>
                 </div>
                 <p>${f[2]}</p>
             </div>
@@ -59,11 +59,11 @@ function afficherAvis(avisClients, conteneur) {
                 <img src="${a.photo}" alt="Photo de ${a.nom}">
                 <h3>${a.nom}</h3>
                 <div class="stars">
-                    <span data-value="1">★</span>
-                    <span data-value="2">★</span>
-                    <span data-value="3">★</span>
-                    <span data-value="4">★</span>
-                    <span data-value="5">★</span>
+                    <span data-value="1"><i class="fa-solid fa-star"></i></span>
+                    <span data-value="2"><i class="fa-solid fa-star"></i></span>
+                    <span data-value="3"><i class="fa-solid fa-star"></i></span>
+                    <span data-value="4"><i class="fa-solid fa-star"></i></span>
+                    <span data-value="5"><i class="fa-solid fa-star"></i></span>
                 </div>
                 <p>${a.commentaire}</p>
             </div>
