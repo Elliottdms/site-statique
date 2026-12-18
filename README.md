@@ -16,3 +16,15 @@ Cela permet donc de créer un back-end sans avoir a modifier une bonne partie du
 Dans cette partie là, j'ai récupérer mes scripts de base (sauf le style.css) et j'ai pu implémenter tailwind grace à une commande sur WSL. J'ai ensuite préparé mon environement locale afin de pouvoir avoir accès a la vue. J'ai rencontré un problème de confusion entre windows et linux ce qui empêchais l'iuverture du serveur mais après des recherches, de l'ia et une réinstallation, j'ai pu régler ce problème en quelques heures. Après ça, j'ai commencer à implémenter tailwind dans mon html et dans mon js.
 
 Pour le coté graphique du site, j'ai décidé de m'inspirer du design sobre de Apple, celà permet de rendre le site jolie et simple. 
+
+
+Logiciels utilisé : 
+
+En plus des logiciciels présent dans le PDF, j'ai utilisé :
+
+IDE Vs code
+chatGPT
+Dev Tools
+google chrome
+edge
+safari

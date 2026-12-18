@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Klivio - accueil</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_outward" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_outward">
     <script src="https://kit.fontawesome.com/6f33149dd0.js" crossorigin="anonymous"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,33 +15,32 @@
 <body class="bg-white text-[#1d1d1f] antialiased" style="font-family: 'Inter', sans-serif;">
 <!-- header -->
     <header class="relative z-50 w-full border-b border-gray-200/70 bg-white/80 backdrop-blur-xl max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-        <img id = logo src="assets/logo.png" alt="logo" class="w-28 object-contain drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
-        <a href="http://" class="hidden md:block text-sm font-medium text-gray-600 hover:text-black transition">Les formations</a>
-        <div class = "recherche hidden md:flex items-center bg-[#f5f5f7] rounded-full px-4 py-2" alt = "barre de recherche">
-            <input type="text" placeholder="Rechercher..." class="bg-transparent outline-none text-sm w-32">
-            <button id="loupe" aria-label="rechercher"><i class="fa-solid fa-magnifying-glass text-gray-500" aria-hidden="true"></i></button>
+        <img id="logo" src="assets/logo.png" alt="Logo Klivio" class="w-28 object-contain drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
+        <a href="#" class="hidden md:block text-sm font-medium text-gray-600 hover:text-black transition">Les formations</a>
+        <div class="recherche hidden md:flex items-center bg-[#f5f5f7] rounded-full px-4 py-2">
+            <input type="search" placeholder="Rechercher..." aria-label="Rechercher une formation" class="bg-transparent outline-none text-sm w-32">
+            <button id="loupe" type="button" aria-label="Lancer la recherche"><i class="fa-solid fa-magnifying-glass text-gray-500" aria-hidden="true"></i></button>
         </div>
-        <div class ="button-compte hidden md:flex items-center gap-3">
-            <button id="connexion" class="text-sm font-medium hover:text-blue-600 transition">connexion</button>
-            <button id="inscription" class="bg-[#0071e3] text-white px-5 py-2.5 rounded-full text-sm font-medium hover:bg-blue-700 hover:scale-105 transition">inscription</button>
+        <div class="button-compte hidden md:flex items-center gap-3">
+            <button id="connexion" type="button" class="text-sm font-medium hover:text-blue-600 transition">connexion</button>
+            <button id="inscription" type="button" class="bg-[#0071e3] text-white px-5 py-2.5 rounded-full text-sm font-medium hover:bg-blue-700 hover:scale-105 transition">inscription</button>
         </div>
-        <button class="burger md:hidden text-2xl" id="burger" aria-label="ouvrir le menu">☰</button>
+        <button class="burger md:hidden text-2xl" id="burger" type="button" aria-label="Ouvrir le menu">☰</button>
     </header>
 <!-- hero -->
     <section class="hero min-h-[650px] mx-6 my-8 rounded-3xl overflow-hidden border border-gray-200/60 shadow-2xl flex items-center justify-center text-center px-6 bg-[linear-gradient(to_bottom,rgba(245,245,247,0.2),rgba(0,0,0,0.3)),url('/assets/bg-header.png')] bg-cover bg-center bg-no-repeat">
-        <div class = "contenu-hero max-w-5xl mx-auto py-24">
+        <div class="contenu-hero max-w-5xl mx-auto py-24">
             <h1 class="!text-4xl sm:!text-5xl md:!text-7xl lg:!text-8xl font-bold tracking-tight leading-[1.05] mt-7 text-white">KLIVIO, L'ALIÉ DE VOTRE PROGRESSION</h1>
             <p class="!text-base md:text-xl text-white mt-8 max-w-2xl mx-auto leading-relaxed">LES MEILLEURES FORMATIONS SUR LE DÉVELOPPEMENT PERSONEL</p>
-            <button class = "savoir-plus mt-10 bg-[#0071e3] text-white px-8 py-4 rounded-full font-semibold hover:bg-blue-700 hover:scale-105 transition">En savoir plus</button>
+            <button class="savoir-plus mt-10 bg-[#0071e3] text-white px-8 py-4 rounded-full font-semibold hover:bg-blue-700 hover:scale-105 transition" type="button">En savoir plus</button>
         </div>
     </section>
-
 <!-- Section 1 -->
         <section class="container max-w-7xl mx-auto px-6 py-28">
             <h2 class="text-4xl md:text-5xl font-bold tracking-tight mb-12">Nos formations populaires</h2>
             <div id="formations-populaires" class="formations grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
             <div class="text-center mt-12">
-                <button id="infos" class="bg-[#1d1d1f] text-white px-8 py-4 rounded-full font-medium hover:bg-gray-700 transition">Voir plus de formations</button>
+                <button id="infos" type="button" class="bg-[#1d1d1f] text-white px-8 py-4 rounded-full font-medium hover:bg-gray-700 transition">Voir plus de formations</button>
             </div>
         </section>
 
@@ -51,7 +50,7 @@
                 <h2 class="text-4xl md:text-5xl font-bold tracking-tight mb-12">Les formations récentes</h2>
                 <div id="formations-recentes" class="formations grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
                 <div class="text-center mt-12">
-                    <button id="infos-recentes" class="bg-white border border-gray-200 px-8 py-4 rounded-full font-medium hover:bg-gray-100 transition">Voir plus de formations</button>
+                    <button id="infos-recentes" type="button" class="bg-white border border-gray-200 px-8 py-4 rounded-full font-medium hover:bg-gray-100 transition">Voir plus de formations</button>
                 </div>
             </div>
         </section>
@@ -67,54 +66,52 @@
 <!-- description -->
         <section class="description bg-[#f5f5f7] py-28 px-6">
             <div class="max-w-7xl mx-auto">
-                <div class = "description1 bg-white rounded-[32px] p-8 md:p-16 grid md:grid-cols-2 gap-12 items-center mb-10">
+                <div class="description1 bg-white rounded-[32px] p-8 md:p-16 grid md:grid-cols-2 gap-12 items-center mb-10">
                     <div>
                         <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-8">Les avantages Klivio</h2>
                         <ul class="space-y-6 text-gray-600">
-                            <li class="flex gap-4 items-start"> <span class="material-symbols-outlined text-blue-600">arrow_outward</span>Suivi de sa progression </li>
-                            <li class="flex gap-4 items-start"><i class="fa-solid fa-pen text-blue-600"></i>Exercices et QCM pour la mise en pratique  </li>
-                            <li class="flex gap-4 items-start"><i class="fa-solid fa-download text-blue-600"></i>Possibilité de télécharger/imprimer les formations  </li>
-                            <li class="flex gap-4 items-start"><i class="fa-regular fa-star text-blue-600"></i>Contenu qualitatif et vérifié  </li>
-                            <li class="flex gap-4 items-start"><i class="fa-solid fa-clock-rotate-left text-blue-600"></i>Suivi en autonomie, 24h/24, 7j/7 </li>
-                            <li class="flex gap-4 items-start"><i class="fa-regular fa-message text-blue-600"></i>Espaces d'échanges dédiés pour poser ses questions sur les formations </li>
+                            <li class="flex gap-4 items-start"><span class="material-symbols-outlined text-blue-600" aria-hidden="true">arrow_outward</span>Suivi de sa progression</li>
+                            <li class="flex gap-4 items-start"><i class="fa-solid fa-pen text-blue-600" aria-hidden="true"></i>Exercices et QCM pour la mise en pratique</li>
+                            <li class="flex gap-4 items-start"><i class="fa-solid fa-download text-blue-600" aria-hidden="true"></i>Possibilité de télécharger/imprimer les formations</li>
+                            <li class="flex gap-4 items-start"><i class="fa-regular fa-star text-blue-600" aria-hidden="true"></i>Contenu qualitatif et vérifié</li>
+                            <li class="flex gap-4 items-start"><i class="fa-solid fa-clock-rotate-left text-blue-600" aria-hidden="true"></i>Suivi en autonomie, 24h/24, 7j/7</li>
+                            <li class="flex gap-4 items-start"><i class="fa-regular fa-message text-blue-600" aria-hidden="true"></i>Espaces d'échanges dédiés pour poser ses questions sur les formations</li>
                         </ul>
                     </div>
-                    <img src="assets/avantages.png" alt="image de présentation" class="w-full rounded-3xl object-cover">
+                    <img src="assets/avantages.png" alt="Présentation des avantages de Klivio" class="w-full rounded-3xl object-cover">
                 </div>
-                
 
-                <div class = "description2 bg-[#1d1d1f] text-white rounded-[32px] p-8 md:p-16 grid md:grid-cols-2 gap-12 items-center mb-10">
+                <div class="description2 bg-[#1d1d1f] text-white rounded-[32px] p-8 md:p-16 grid md:grid-cols-2 gap-12 items-center mb-10">
                     <div>
                         <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-8">Créez vos formations avec Klivio</h2>
                         <ul class="space-y-6 text-gray-300">
-                            <li class="flex gap-4 items-start"><i class="fa-solid fa-hand-holding-heart text-blue-400"></i>Commission unique, au pourcentage sur les ventes  </li>
-                            <li class="flex gap-4 items-start"><i class="fa-solid fa-thumbs-up text-blue-400"></i>Mise en avant sur la plateforme </li>
-                            <li class="flex gap-4 items-start"><i class="fa-solid fa-pen text-blue-400"></i>Contrôle total sur le cours : contenu, prix </li>
-                            <li class="flex gap-4 items-start"><i class="fa-solid fa-gear text-blue-400"></i></i>Fonctionnalités avancées : espace commentaires, 
-                                possibilité de créer des QCM, exercices, vidéos, 
-                                téléchargement en PDF, suivi des statistiques des 
-                                ventes, gestion de codes promos, gestion de la 
+                            <li class="flex gap-4 items-start"><i class="fa-solid fa-hand-holding-heart text-blue-400" aria-hidden="true"></i>Commission unique, au pourcentage sur les ventes</li>
+                            <li class="flex gap-4 items-start"><i class="fa-solid fa-thumbs-up text-blue-400" aria-hidden="true"></i>Mise en avant sur la plateforme</li>
+                            <li class="flex gap-4 items-start"><i class="fa-solid fa-pen text-blue-400" aria-hidden="true"></i>Contrôle total sur le cours : contenu, prix</li>
+                            <li class="flex gap-4 items-start"><i class="fa-solid fa-gear text-blue-400" aria-hidden="true"></i>Fonctionnalités avancées : espace commentaires,
+                                possibilité de créer des QCM, exercices, vidéos,
+                                téléchargement en PDF, suivi des statistiques des
+                                ventes, gestion de codes promos, gestion de la
                                 facturation, etc </li>
-                            <li class="flex gap-4 items-start"> <i class="fa-solid fa-circle-user text-blue-400"></i>Le professeur reste 100% propriétaire de sa formation et conserve tous ses droits d’auteur</li>
+                            <li class="flex gap-4 items-start"><i class="fa-solid fa-circle-user text-blue-400" aria-hidden="true"></i>Le professeur reste 100% propriétaire de sa formation et conserve tous ses droits d’auteur</li>
                         </ul>
                     </div>
-                    <img src="assets/become-author.png" alt="image de présentation" class="w-full rounded-3xl object-cover">
+                    <img src="assets/become-author.png" alt="Présentation de l'espace destiné aux créateurs de formations" class="w-full rounded-3xl object-cover">
                 </div>
-                
 
-                <div class = "a props bg-white rounded-[32px] p-10 md:p-16 text-center">
+                <div class="a props bg-white rounded-[32px] p-10 md:p-16 text-center">
                     <h2 class="text-4xl font-bold tracking-tight mb-6">À propos de Klivio</h2>
-                    <p class="text-gray-500 text-lg leading-relaxed max-w-3xl mx-auto">Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre 
-                        approche éducative. Nous nous engageons à assurer une rémunération 
-                        équitable pour les créateurs de contenu, reconnaissant la qualité de leur 
-                        travail. 
-                        Favorisant l'autonomie d'apprentissage, notre plateforme offre la flexibilité  
-                        écessaire pour explorer divers sujets. La transparence est au cœur de notre 
-                        démarche, garantissant une clarté totale sur les formations que les 
-                        instructeurs proposent. Ensemble, ces valeurs forment le socle d'une  
-                        ducation enrichissante et équitable, guidant notre mission d'offrir des 
+                    <p class="text-gray-500 text-lg leading-relaxed max-w-3xl mx-auto">Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre
+                        approche éducative. Nous nous engageons à assurer une rémunération
+                        équitable pour les créateurs de contenu, reconnaissant la qualité de leur
+                        travail.
+                        Favorisant l'autonomie d'apprentissage, notre plateforme offre la flexibilité
+                        écessaire pour explorer divers sujets. La transparence est au cœur de notre
+                        démarche, garantissant une clarté totale sur les formations que les
+                        instructeurs proposent. Ensemble, ces valeurs forment le socle d'une
+                        ducation enrichissante et équitable, guidant notre mission d'offrir des
                         pportunités d'apprentissage de qualité</p>
-                    <img src="assets/logo.png" alt="logo" class="w-32 mx-auto mt-8 drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
+                    <img src="assets/logo.png" alt="Logo Klivio" class="w-32 mx-auto mt-8 drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]">
                 </div>
             </div>
         </section>
@@ -122,18 +119,18 @@
         <section class="contact max-w-3xl mx-auto px-6 py-28">
             <div class="text-center mb-12">
                 <p class="text-blue-600 font-semibold text-sm mb-3">CONTACT</p>
-                <H2 class="text-4xl md:text-5xl font-bold tracking-tight">Nous contacter</H2>
+                <h2 class="text-4xl md:text-5xl font-bold tracking-tight">Nous contacter</h2>
             </div>
 
             <form id="contact" class="bg-[#f5f5f7] p-8 md:p-12 rounded-[32px] space-y-5">
-                <input type="text" placeholder="Votre nom" class="w-full bg-white rounded-xl px-5 py-4 outline-none focus:ring-2 focus:ring-blue-500">
-                <input type="email" placeholder="Votre email" class="w-full bg-white rounded-xl px-5 py-4 outline-none focus:ring-2 focus:ring-blue-500">
-                <textarea placeholder="Votre message..." rows="5" class="w-full bg-white rounded-xl px-5 py-4 outline-none resize-none focus:ring-2 focus:ring-blue-500"></textarea>
+                <input type="text" name="nom" placeholder="Votre nom" aria-label="Votre nom" autocomplete="name" required class="w-full bg-white rounded-xl px-5 py-4 outline-none focus:ring-2 focus:ring-blue-500">
+                <input type="email" name="email" placeholder="Votre email" aria-label="Votre adresse e-mail" autocomplete="email" required class="w-full bg-white rounded-xl px-5 py-4 outline-none focus:ring-2 focus:ring-blue-500">
+                <textarea name="message" placeholder="Votre message..." rows="5" aria-label="Votre message" required class="w-full bg-white rounded-xl px-5 py-4 outline-none resize-none focus:ring-2 focus:ring-blue-500"></textarea>
                 <button type="submit" class="w-full bg-[#0071e3] text-white py-4 rounded-full font-semibold hover:bg-blue-700 transition">Envoyer</button>
             </form>
         </section>
 <!-- footer -->
-        
+
 <footer class="footer bg-[#1d1d1f] text-white px-6 pt-16 pb-8">
 
     <div class="max-w-7xl mx-auto">
@@ -144,8 +141,8 @@
             </div>
 
             <div class="footer-legal">
-                <h4 class="font-semibold mb-6">Mentions légales</h4>
-                <nav class="flex flex-col gap-4 text-gray-400 text-sm">
+                <h3 class="font-semibold mb-6">Mentions légales</h3>
+                <nav aria-label="Mentions légales" class="flex flex-col gap-4 text-gray-400 text-sm">
                     <a href="#" class="hover:text-white transition">CGU</a>
                     <a href="#" class="hover:text-white transition">CGV</a>
                     <a href="#" class="hover:text-white transition">FAQ</a>
@@ -154,17 +151,17 @@
             </div>
 
             <div class="footer-coordonnees">
-                <h4 class="font-semibold mb-6">Coordonnées</h4>
+                <h3 class="font-semibold mb-6">Coordonnées</h3>
                 <div class="flex flex-col gap-4 text-gray-400 text-sm">
-                    <a href="#" class="hover:text-white transition"><i class="fa-solid fa-location-dot mr-2"></i> 1 place république,<br>75003 Paris</a>
-                    <a href="#" class="hover:text-white transition"><i class="fa-solid fa-phone mr-2"></i> 01.02.03.04.05</a>
-                    <a href="#" class="hover:text-white transition"><i class="fa-regular fa-envelope mr-2"></i> contact@klivio.fr</a>
+                    <a href="#" class="hover:text-white transition"><i class="fa-solid fa-location-dot mr-2" aria-hidden="true"></i> 1 place république,<br>75003 Paris</a>
+                    <a href="tel:0102030405" class="hover:text-white transition"><i class="fa-solid fa-phone mr-2" aria-hidden="true"></i> 01.02.03.04.05</a>
+                    <a href="mailto:contact@klivio.fr" class="hover:text-white transition"><i class="fa-regular fa-envelope mr-2" aria-hidden="true"></i> contact@klivio.fr</a>
                 </div>
             </div>
 
             <div class="button-compte flex flex-col gap-3">
-                <button id="connexion" class="border border-gray-600 rounded-full py-3 hover:bg-white hover:text-black transition">Connexion</button>
-                <button id="inscription" class="bg-[#0071e3] rounded-full py-3 hover:bg-blue-700 transition">Inscription</button>
+                <button id="connexion-footer" type="button" class="border border-gray-600 rounded-full py-3 hover:bg-white hover:text-black transition">Connexion</button>
+                <button id="inscription-footer" type="button" class="bg-[#0071e3] rounded-full py-3 hover:bg-blue-700 transition">Inscription</button>
             </div>
         </div>
 
@@ -173,10 +170,10 @@
 
             <div class="footer-social flex items-center gap-6 text-gray-400">
                 <span class="text-sm">Suivez-nous</span>
-                <a href="#" aria-label="Facebook" class="hover:text-white transition"><i class="fa-brands fa-facebook text-xl"></i></a>
-                <a href="#" aria-label="Twitter" class="hover:text-white transition"><i class="fa-brands fa-x-twitter text-xl"></i></a>
-                <a href="#" aria-label="Instagram" class="hover:text-white transition"><i class="fa-brands fa-instagram text-xl"></i></a>
-                <a href="#" aria-label="Linkedln" class="hover:text-white transition"><i class="fa-brands fa-square-linkedin text-xl"></i></a>
+                <a href="#" aria-label="Facebook" class="hover:text-white transition"><i class="fa-brands fa-facebook text-xl" aria-hidden="true"></i></a>
+                <a href="#" aria-label="Twitter" class="hover:text-white transition"><i class="fa-brands fa-x-twitter text-xl" aria-hidden="true"></i></a>
+                <a href="#" aria-label="Instagram" class="hover:text-white transition"><i class="fa-brands fa-instagram text-xl" aria-hidden="true"></i></a>
+                <a href="#" aria-label="LinkedIn" class="hover:text-white transition"><i class="fa-brands fa-square-linkedin text-xl" aria-hidden="true"></i></a>
             </div>
         </div>
 
