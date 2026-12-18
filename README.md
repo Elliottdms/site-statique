@@ -1,6 +1,6 @@
 # site-statique
 Site web publique : https://elliottdms.github.io/site-statique/
-
+Site tailwind : https://elliottdms.github.io/site-statique/tailwind/index.html
 
 # Partie 1 : Reproduction du Site en html et css
 
